@@ -1,0 +1,22 @@
+# Orchestration
+prefect>=2.19,<3.0
+
+# Data processing
+pandas>=2.2
+numpy>=1.26
+pandera>=0.19
+
+# Database
+sqlalchemy>=2.0
+psycopg2-binary>=2.9
+
+# Anomaly detection
+scikit-learn>=1.5
+pyod>=2.0
+
+# Config
+pyyaml>=6.0
+python-dotenv>=1.0
+
+# Sample data generation (not needed in production, only for sample_data/generate_mock_csvs.py)
+faker>=25.0
